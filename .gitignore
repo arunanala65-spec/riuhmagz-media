@@ -1,0 +1,11 @@
+# Repo ini hanya untuk media publik. Blokir semua yang bukan gambar.
+.env
+.env.*
+*.env
+*.json
+*.key
+*.pem
+*.secret
+credentials*
+*token*
+!README.md
